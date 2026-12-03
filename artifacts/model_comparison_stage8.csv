@@ -1,0 +1,6 @@
+model,train_pr_auc,val_pr_auc,gen_gap_pr_auc,val_roc_auc,val_precision,val_recall,val_f1,val_recall_0_1pct_fpr,val_recall_1pct_fpr,train_time_s,pred_ms_1k,interpretability
+logistic_regression,0.7305,0.7846,-0.0541,0.9765,0.023,0.8947,0.0449,0.7895,0.8596,3.5377,1.9912,High (linear log-odds weights per feature)
+xgboost,0.9971,0.7789,0.2182,0.9764,0.6567,0.7719,0.7097,0.7895,0.8421,3.2837,1.9641,Medium (boosted tree ensemble; strong SHAP TreeExplainer support)
+random_forest,0.9768,0.7683,0.2085,0.9615,0.913,0.7368,0.8155,0.7895,0.8421,14.1838,2.8014,Medium (ensemble of trees; needs feature importance / SHAP)
+decision_tree,0.7736,0.6263,0.1473,0.8921,0.0344,0.7895,0.066,0.7544,0.7544,5.4458,1.2919,High (explicit human-readable if/else rules)
+isolation_forest,0.3229,0.0283,0.2946,0.9462,0.0099,0.0175,0.0127,0.0,0.4211,3.5336,8.8767,Low-Medium (unsupervised path-length anomaly score)

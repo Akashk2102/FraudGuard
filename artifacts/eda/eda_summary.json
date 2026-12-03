@@ -1,0 +1,123 @@
+{
+  "shape": {
+    "rows": 284807,
+    "columns": 31
+  },
+  "missing_values_total": 0,
+  "columns_with_missing": {},
+  "duplicates": {
+    "exact_duplicate_rows": 1081,
+    "duplicate_legitimate_rows": 1062,
+    "duplicate_fraud_rows": 19,
+    "conflicting_label_feature_groups": 0
+  },
+  "class_distribution": {
+    "legitimate_count": 284315,
+    "fraud_count": 492,
+    "fraud_rate_percent": 0.1727
+  },
+  "amount_stats_by_class": {
+    "legitimate": {
+      "count": 284315,
+      "min": 0.0,
+      "q25": 5.65,
+      "median": 22.0,
+      "mean": 88.291,
+      "q75": 77.05,
+      "q95": 364.409,
+      "max": 25691.16,
+      "skewness": 17.0031
+    },
+    "fraudulent": {
+      "count": 492,
+      "min": 0.0,
+      "q25": 1.0,
+      "median": 9.25,
+      "mean": 122.2113,
+      "q75": 105.89,
+      "q95": 640.905,
+      "max": 2125.87,
+      "skewness": 3.7545
+    }
+  },
+  "time_analysis": {
+    "is_monotonic_increasing": true,
+    "duration_hours": 48.0,
+    "windows_12h": [
+      {
+        "window_hours": "(-0.001, 12.0]",
+        "transactions": 47406,
+        "fraud_count": 146,
+        "fraud_rate_percent": 0.308
+      },
+      {
+        "window_hours": "(12.0, 24.0]",
+        "transactions": 97381,
+        "fraud_count": 135,
+        "fraud_rate_percent": 0.1386
+      },
+      {
+        "window_hours": "(24.0, 36.0]",
+        "transactions": 47445,
+        "fraud_count": 96,
+        "fraud_rate_percent": 0.2023
+      },
+      {
+        "window_hours": "(36.0, 48.5]",
+        "transactions": 92575,
+        "fraud_count": 115,
+        "fraud_rate_percent": 0.1242
+      }
+    ]
+  },
+  "top_correlations_with_class": [
+    {
+      "feature": "V17",
+      "pearson_r": -0.3265
+    },
+    {
+      "feature": "V14",
+      "pearson_r": -0.3025
+    },
+    {
+      "feature": "V12",
+      "pearson_r": -0.2606
+    },
+    {
+      "feature": "V10",
+      "pearson_r": -0.2169
+    },
+    {
+      "feature": "V16",
+      "pearson_r": -0.1965
+    },
+    {
+      "feature": "V3",
+      "pearson_r": -0.193
+    },
+    {
+      "feature": "V7",
+      "pearson_r": -0.1873
+    },
+    {
+      "feature": "V11",
+      "pearson_r": 0.1549
+    },
+    {
+      "feature": "V4",
+      "pearson_r": 0.1334
+    },
+    {
+      "feature": "V18",
+      "pearson_r": -0.1115
+    },
+    {
+      "feature": "V1",
+      "pearson_r": -0.1013
+    },
+    {
+      "feature": "V9",
+      "pearson_r": -0.0977
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "tracking_uri": "file:///C:/projects/ML%20%21/FraudGaurd/mlruns",
+  "experiment_name": "FraudGuard_Fraud_Detection",
+  "experiment_id": "504618958789025670",
+  "total_logged_runs": 9,
+  "final_run_id": "ff633e3bd82b4ac6959a6be55d9de463",
+  "registered_model_name": "FraudGuardClassifier",
+  "latest_model_version": 1
+}

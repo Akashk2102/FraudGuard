@@ -1,0 +1,185 @@
+{
+  "model_name": "xgboost_tuned",
+  "sample_size": 2002,
+  "causation_note": "IMPORTANT: SHAP feature importance measures how strongly each feature contributed to the model's prediction via learned correlations. It is NOT proof of real-world causation.",
+  "global_top_15_features": [
+    {
+      "feature": "V4",
+      "mean_abs_shap": 1.76463
+    },
+    {
+      "feature": "V14",
+      "mean_abs_shap": 1.75204
+    },
+    {
+      "feature": "V12",
+      "mean_abs_shap": 1.00157
+    },
+    {
+      "feature": "pca_l2_norm",
+      "mean_abs_shap": 0.78832
+    },
+    {
+      "feature": "V10",
+      "mean_abs_shap": 0.74296
+    },
+    {
+      "feature": "pca_max_abs",
+      "mean_abs_shap": 0.72683
+    },
+    {
+      "feature": "V11",
+      "mean_abs_shap": 0.72546
+    },
+    {
+      "feature": "V8",
+      "mean_abs_shap": 0.56898
+    },
+    {
+      "feature": "V19",
+      "mean_abs_shap": 0.40852
+    },
+    {
+      "feature": "V7",
+      "mean_abs_shap": 0.40033
+    },
+    {
+      "feature": "Amount",
+      "mean_abs_shap": 0.39783
+    },
+    {
+      "feature": "V1",
+      "mean_abs_shap": 0.37994
+    },
+    {
+      "feature": "V17",
+      "mean_abs_shap": 0.35573
+    },
+    {
+      "feature": "V23",
+      "mean_abs_shap": 0.33249
+    },
+    {
+      "feature": "V24",
+      "mean_abs_shap": 0.32674
+    }
+  ],
+  "local_fraud_example": {
+    "test_row_index": 15815,
+    "actual_class": 1,
+    "predicted_probability": 0.999996,
+    "base_value_log_odds": 1.8549,
+    "top_drivers": [
+      {
+        "feature": "V14",
+        "scaled_value": -16.6121,
+        "shap_value": 4.31,
+        "direction": "increases_fraud_risk"
+      },
+      {
+        "feature": "V10",
+        "scaled_value": -3.6258,
+        "shap_value": 1.5899,
+        "direction": "increases_fraud_risk"
+      },
+      {
+        "feature": "V4",
+        "scaled_value": 3.7984,
+        "shap_value": 1.2153,
+        "direction": "increases_fraud_risk"
+      },
+      {
+        "feature": "V17",
+        "scaled_value": -7.7569,
+        "shap_value": 1.0199,
+        "direction": "increases_fraud_risk"
+      },
+      {
+        "feature": "V12",
+        "scaled_value": -8.3751,
+        "shap_value": 0.8089,
+        "direction": "increases_fraud_risk"
+      },
+      {
+        "feature": "pca_l2_norm",
+        "scaled_value": 9.9535,
+        "shap_value": 0.7795,
+        "direction": "increases_fraud_risk"
+      },
+      {
+        "feature": "V28",
+        "scaled_value": 4.8767,
+        "shap_value": -0.7077,
+        "direction": "decreases_fraud_risk"
+      },
+      {
+        "feature": "V7",
+        "scaled_value": -2.0397,
+        "shap_value": 0.5296,
+        "direction": "increases_fraud_risk"
+      }
+    ]
+  },
+  "local_legit_example": {
+    "test_row_index": 53852,
+    "actual_class": 0,
+    "predicted_probability": 0.0,
+    "base_value_log_odds": 1.8549,
+    "top_drivers": [
+      {
+        "feature": "V4",
+        "scaled_value": -0.507,
+        "shap_value": -2.3164,
+        "direction": "decreases_fraud_risk"
+      },
+      {
+        "feature": "V14",
+        "scaled_value": 0.3404,
+        "shap_value": -2.218,
+        "direction": "decreases_fraud_risk"
+      },
+      {
+        "feature": "V8",
+        "scaled_value": 1.1941,
+        "shap_value": -1.2952,
+        "direction": "decreases_fraud_risk"
+      },
+      {
+        "feature": "V11",
+        "scaled_value": -0.795,
+        "shap_value": -1.1052,
+        "direction": "decreases_fraud_risk"
+      },
+      {
+        "feature": "V12",
+        "scaled_value": 0.4967,
+        "shap_value": -0.9755,
+        "direction": "decreases_fraud_risk"
+      },
+      {
+        "feature": "pca_l2_norm",
+        "scaled_value": -0.2333,
+        "shap_value": -0.8902,
+        "direction": "decreases_fraud_risk"
+      },
+      {
+        "feature": "pca_max_abs",
+        "scaled_value": -0.0091,
+        "shap_value": -0.7992,
+        "direction": "decreases_fraud_risk"
+      },
+      {
+        "feature": "V10",
+        "scaled_value": 0.5112,
+        "shap_value": -0.7154,
+        "direction": "decreases_fraud_risk"
+      }
+    ]
+  },
+  "plots": {
+    "beeswarm": "C:\\projects\\ML !\\FraudGaurd\\artifacts\\shap\\01_shap_summary_beeswarm.png",
+    "global_bar": "C:\\projects\\ML !\\FraudGaurd\\artifacts\\shap\\02_shap_global_importance_bar.png",
+    "local_fraud_waterfall": "C:\\projects\\ML !\\FraudGaurd\\artifacts\\shap\\03_shap_local_fraud_waterfall.png",
+    "local_legit_waterfall": "C:\\projects\\ML !\\FraudGaurd\\artifacts\\shap\\04_shap_local_legit_waterfall.png"
+  }
+}

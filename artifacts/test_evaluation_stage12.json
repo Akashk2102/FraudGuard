@@ -1,0 +1,48 @@
+{
+  "model_name": "xgboost_tuned",
+  "selected_threshold": 0.98,
+  "test_rows": 56746,
+  "test_fraud_count": 74,
+  "test_predict_time_seconds": 0.4867,
+  "test_predict_ms_per_1k": 8.5776,
+  "test_metrics_default_0_50": {
+    "threshold": 0.5,
+    "precision": 0.8,
+    "recall": 0.7568,
+    "f1": 0.7778,
+    "pr_auc": 0.7869,
+    "roc_auc": 0.9763,
+    "fpr": 0.000247,
+    "fnr": 0.2432,
+    "recall_at_1pct_fpr": 0.8514,
+    "recall_at_0_1pct_fpr": 0.7703,
+    "confusion_matrix": {
+      "tn": 56658,
+      "fp": 14,
+      "fn": 18,
+      "tp": 56
+    }
+  },
+  "test_metrics_selected_threshold": {
+    "threshold": 0.98,
+    "precision": 0.9138,
+    "recall": 0.7162,
+    "f1": 0.803,
+    "pr_auc": 0.7869,
+    "roc_auc": 0.9763,
+    "fpr": 8.8e-05,
+    "fnr": 0.2838,
+    "recall_at_1pct_fpr": 0.8514,
+    "recall_at_0_1pct_fpr": 0.7703,
+    "confusion_matrix": {
+      "tn": 56667,
+      "fp": 5,
+      "fn": 21,
+      "tp": 53
+    }
+  },
+  "plots": {
+    "roc_pr_curves": "C:\\projects\\ML !\\FraudGaurd\\artifacts\\evaluation\\test_roc_pr_curves.png",
+    "confusion_matrix": "C:\\projects\\ML !\\FraudGaurd\\artifacts\\evaluation\\test_confusion_matrix.png"
+  }
+}

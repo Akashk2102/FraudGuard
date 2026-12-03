@@ -1,0 +1,4 @@
+model,cv_pr_auc,train_pr_auc,val_pr_auc,gen_gap,val_roc_auc,val_recall_0_1pct_fpr,val_precision,val_recall,search_time_s
+xgboost_tuned,0.868,1.0,0.7922,0.2078,0.9834,0.7895,0.7049,0.7544,100.86
+random_forest_tuned,0.8513,0.9742,0.7495,0.2247,0.9683,0.7895,0.9459,0.614,162.72
+logistic_regression_tuned,0.7636,0.779,0.7003,0.0787,0.9718,0.7895,0.7838,0.5088,24.52

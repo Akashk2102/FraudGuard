@@ -1,0 +1,71 @@
+{
+  "source": {
+    "provider": "OpenML",
+    "id": "1597",
+    "name": "creditcard",
+    "version": "1",
+    "version_label": "V1_250615",
+    "creator": [
+      "Andrea Dal Pozzolo",
+      "Olivier Caelen",
+      "Gianluca Bontempi"
+    ],
+    "upload_date": "2015-06-25T16:52:17",
+    "openml_licence": "Public",
+    "original_release_note": "ULB Machine Learning Group European Cardholder Credit Card Fraud Dataset (originally published under Database Contents License DbCL v1.0).",
+    "download_url": "https://openml.org/data/v1/download/1673544/creditcard.arff"
+  },
+  "checksums": {
+    "md5": "178bcf9bb1f31a3dfe12d0e577884add",
+    "sha256": "fdaf12730dc1fc426f318b71349f24f5c5fd00aa1152940be7e7509ae3d89d2a"
+  },
+  "integrity": {
+    "num_rows": 284807,
+    "num_columns": 31,
+    "columns": [
+      "Time",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6",
+      "V7",
+      "V8",
+      "V9",
+      "V10",
+      "V11",
+      "V12",
+      "V13",
+      "V14",
+      "V15",
+      "V16",
+      "V17",
+      "V18",
+      "V19",
+      "V20",
+      "V21",
+      "V22",
+      "V23",
+      "V24",
+      "V25",
+      "V26",
+      "V27",
+      "V28",
+      "Amount",
+      "Class"
+    ],
+    "missing_values": 0,
+    "duplicate_rows": 1081,
+    "legitimate_count": 284315,
+    "fraud_count": 492,
+    "fraud_rate_percent": 0.1727,
+    "imbalance_ratio_legit_to_fraud": 577.88,
+    "time_min_seconds": 0.0,
+    "time_max_seconds": 172792.0,
+    "amount_min": 0.0,
+    "amount_median": 22.0,
+    "amount_mean": 88.3496,
+    "amount_max": 25691.16
+  }
+}

@@ -1,0 +1,34 @@
+# Core Data & Numerical Computing
+numpy>=2.1.0,<3.0.0
+pandas>=2.2.3,<3.0.0
+
+# Visualization
+matplotlib>=3.9.2,<4.0.0
+seaborn>=0.13.2,<1.0.0
+
+# Machine Learning & Imbalanced Data
+scikit-learn>=1.6.0,<2.0.0
+xgboost>=2.1.3,<3.0.0
+imbalanced-learn>=0.13.0,<1.0.0
+
+# Explainable AI
+shap>=0.46.0,<1.0.0
+
+# Experiment Tracking
+mlflow>=2.19.0,<3.0.0
+
+# Model Serialization
+joblib>=1.4.2,<2.0.0
+
+# Notebooks (EDA)
+jupyter>=1.1.0
+ipykernel>=6.29.5
+
+# Backend API
+fastapi>=0.115.6,<1.0.0
+uvicorn[standard]>=0.32.1,<1.0.0
+pydantic>=2.10.3,<3.0.0
+
+# Testing & HTTP Client
+pytest>=8.3.4,<9.0.0
+httpx>=0.28.1,<1.0.0

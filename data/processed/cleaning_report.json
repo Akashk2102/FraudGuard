@@ -1,0 +1,14 @@
+{
+  "initial_rows": 284807,
+  "rows_dropped_invalid_target_or_time": 0,
+  "rows_dropped_negative_amount": 0,
+  "infinite_values_replaced": 0,
+  "conflicting_duplicate_rows_dropped": 0,
+  "exact_duplicate_rows_dropped": 1081,
+  "final_rows": 283726,
+  "final_legitimate_count": 283253,
+  "final_fraud_count": 473,
+  "final_fraud_rate_percent": 0.1667,
+  "remaining_missing_feature_values": 0,
+  "is_time_monotonic": true
+}

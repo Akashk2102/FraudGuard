@@ -1,0 +1,42 @@
+{
+  "strategy": "chronological_60_20_20_no_timestamp_overlap",
+  "splits": [
+    {
+      "name": "train",
+      "num_rows": 170235,
+      "legitimate_count": 169893,
+      "fraud_count": 342,
+      "fraud_rate_percent": 0.2009,
+      "imbalance_ratio_legit_to_fraud": 496.76,
+      "time_min_seconds": 0.0,
+      "time_max_seconds": 120392.0
+    },
+    {
+      "name": "validation",
+      "num_rows": 56745,
+      "legitimate_count": 56688,
+      "fraud_count": 57,
+      "fraud_rate_percent": 0.1004,
+      "imbalance_ratio_legit_to_fraud": 994.53,
+      "time_min_seconds": 120393.0,
+      "time_max_seconds": 145233.0
+    },
+    {
+      "name": "test",
+      "num_rows": 56746,
+      "legitimate_count": 56672,
+      "fraud_count": 74,
+      "fraud_rate_percent": 0.1304,
+      "imbalance_ratio_legit_to_fraud": 765.84,
+      "time_min_seconds": 145234.0,
+      "time_max_seconds": 172792.0
+    }
+  ],
+  "recommended_train_scale_pos_weight": 496.76,
+  "leakage_guards": [
+    "max(Time_train) < min(Time_val) < min(Time_test)",
+    "Preprocessing pipeline is NOT fit before splitting.",
+    "SMOTE / resampling must ONLY be applied inside training folds.",
+    "Test split is locked and excluded from model & threshold selection."
+  ]
+}

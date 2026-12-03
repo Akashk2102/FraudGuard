@@ -1,0 +1,217 @@
+[
+  {
+    "model_name": "logistic_regression",
+    "train_time_seconds": 3.5377,
+    "val_predict_time_seconds": 0.113,
+    "val_predict_ms_per_1k": 1.9912,
+    "train_metrics": {
+      "threshold": 0.5,
+      "precision": 0.0782,
+      "recall": 0.9327,
+      "f1": 0.1443,
+      "pr_auc": 0.7305,
+      "roc_auc": 0.988,
+      "fpr": 0.022126,
+      "fnr": 0.0673,
+      "recall_at_1pct_fpr": 0.8947,
+      "recall_at_0_1pct_fpr": 0.8509,
+      "confusion_matrix": {
+        "tn": 166134,
+        "fp": 3759,
+        "fn": 23,
+        "tp": 319
+      }
+    },
+    "val_metrics": {
+      "threshold": 0.5,
+      "precision": 0.023,
+      "recall": 0.8947,
+      "f1": 0.0449,
+      "pr_auc": 0.7846,
+      "roc_auc": 0.9765,
+      "fpr": 0.038209,
+      "fnr": 0.1053,
+      "recall_at_1pct_fpr": 0.8596,
+      "recall_at_0_1pct_fpr": 0.7895,
+      "confusion_matrix": {
+        "tn": 54522,
+        "fp": 2166,
+        "fn": 6,
+        "tp": 51
+      }
+    },
+    "interpretability": "High (linear log-odds weights per feature)"
+  },
+  {
+    "model_name": "decision_tree",
+    "train_time_seconds": 5.4458,
+    "val_predict_time_seconds": 0.0733,
+    "val_predict_ms_per_1k": 1.2919,
+    "train_metrics": {
+      "threshold": 0.5,
+      "precision": 0.1667,
+      "recall": 1.0,
+      "f1": 0.2857,
+      "pr_auc": 0.7736,
+      "roc_auc": 0.9994,
+      "fpr": 0.010065,
+      "fnr": 0.0,
+      "recall_at_1pct_fpr": 0.9795,
+      "recall_at_0_1pct_fpr": 0.9006,
+      "confusion_matrix": {
+        "tn": 168183,
+        "fp": 1710,
+        "fn": 0,
+        "tp": 342
+      }
+    },
+    "val_metrics": {
+      "threshold": 0.5,
+      "precision": 0.0344,
+      "recall": 0.7895,
+      "f1": 0.066,
+      "pr_auc": 0.6263,
+      "roc_auc": 0.8921,
+      "fpr": 0.022262,
+      "fnr": 0.2105,
+      "recall_at_1pct_fpr": 0.7544,
+      "recall_at_0_1pct_fpr": 0.7544,
+      "confusion_matrix": {
+        "tn": 55426,
+        "fp": 1262,
+        "fn": 12,
+        "tp": 45
+      }
+    },
+    "interpretability": "High (explicit human-readable if/else rules)"
+  },
+  {
+    "model_name": "random_forest",
+    "train_time_seconds": 14.1838,
+    "val_predict_time_seconds": 0.159,
+    "val_predict_ms_per_1k": 2.8014,
+    "train_metrics": {
+      "threshold": 0.5,
+      "precision": 0.8953,
+      "recall": 1.0,
+      "f1": 0.9448,
+      "pr_auc": 0.9768,
+      "roc_auc": 1.0,
+      "fpr": 0.000235,
+      "fnr": 0.0,
+      "recall_at_1pct_fpr": 1.0,
+      "recall_at_0_1pct_fpr": 1.0,
+      "confusion_matrix": {
+        "tn": 169853,
+        "fp": 40,
+        "fn": 0,
+        "tp": 342
+      }
+    },
+    "val_metrics": {
+      "threshold": 0.5,
+      "precision": 0.913,
+      "recall": 0.7368,
+      "f1": 0.8155,
+      "pr_auc": 0.7683,
+      "roc_auc": 0.9615,
+      "fpr": 7.1e-05,
+      "fnr": 0.2632,
+      "recall_at_1pct_fpr": 0.8421,
+      "recall_at_0_1pct_fpr": 0.7895,
+      "confusion_matrix": {
+        "tn": 56684,
+        "fp": 4,
+        "fn": 15,
+        "tp": 42
+      }
+    },
+    "interpretability": "Medium (ensemble of trees; needs feature importance / SHAP)"
+  },
+  {
+    "model_name": "xgboost",
+    "train_time_seconds": 3.2837,
+    "val_predict_time_seconds": 0.1115,
+    "val_predict_ms_per_1k": 1.9641,
+    "train_metrics": {
+      "threshold": 0.5,
+      "precision": 0.9243,
+      "recall": 1.0,
+      "f1": 0.9607,
+      "pr_auc": 0.9971,
+      "roc_auc": 1.0,
+      "fpr": 0.000165,
+      "fnr": 0.0,
+      "recall_at_1pct_fpr": 1.0,
+      "recall_at_0_1pct_fpr": 1.0,
+      "confusion_matrix": {
+        "tn": 169865,
+        "fp": 28,
+        "fn": 0,
+        "tp": 342
+      }
+    },
+    "val_metrics": {
+      "threshold": 0.5,
+      "precision": 0.6567,
+      "recall": 0.7719,
+      "f1": 0.7097,
+      "pr_auc": 0.7789,
+      "roc_auc": 0.9764,
+      "fpr": 0.000406,
+      "fnr": 0.2281,
+      "recall_at_1pct_fpr": 0.8421,
+      "recall_at_0_1pct_fpr": 0.7895,
+      "confusion_matrix": {
+        "tn": 56665,
+        "fp": 23,
+        "fn": 13,
+        "tp": 44
+      }
+    },
+    "interpretability": "Medium (boosted tree ensemble; strong SHAP TreeExplainer support)"
+  },
+  {
+    "model_name": "isolation_forest",
+    "train_time_seconds": 3.5336,
+    "val_predict_time_seconds": 0.5037,
+    "val_predict_ms_per_1k": 8.8767,
+    "train_metrics": {
+      "threshold": 0.5,
+      "precision": 0.3772,
+      "recall": 0.3772,
+      "f1": 0.3772,
+      "pr_auc": 0.3229,
+      "roc_auc": 0.955,
+      "fpr": 0.001254,
+      "fnr": 0.6228,
+      "recall_at_1pct_fpr": 0.6871,
+      "recall_at_0_1pct_fpr": 0.3363,
+      "confusion_matrix": {
+        "tn": 169680,
+        "fp": 213,
+        "fn": 213,
+        "tp": 129
+      }
+    },
+    "val_metrics": {
+      "threshold": 0.5,
+      "precision": 0.0099,
+      "recall": 0.0175,
+      "f1": 0.0127,
+      "pr_auc": 0.0283,
+      "roc_auc": 0.9462,
+      "fpr": 0.001764,
+      "fnr": 0.9825,
+      "recall_at_1pct_fpr": 0.4211,
+      "recall_at_0_1pct_fpr": 0.0,
+      "confusion_matrix": {
+        "tn": 56588,
+        "fp": 100,
+        "fn": 56,
+        "tp": 1
+      }
+    },
+    "interpretability": "Low-Medium (unsupervised path-length anomaly score)"
+  }
+]

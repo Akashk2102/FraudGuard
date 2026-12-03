@@ -1,0 +1,9 @@
+# Lightweight runtime dependencies for FraudGuard FastAPI Docker image
+numpy>=2.1.0,<3.0.0
+pandas>=2.2.3,<3.0.0
+scikit-learn>=1.6.0,<2.0.0
+xgboost>=2.1.3,<3.0.0
+joblib>=1.4.2,<2.0.0
+fastapi>=0.115.6,<1.0.0
+uvicorn[standard]>=0.32.1,<1.0.0
+pydantic>=2.10.3,<3.0.0
